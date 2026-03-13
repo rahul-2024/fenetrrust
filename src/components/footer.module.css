@@ -49,11 +49,12 @@
   height: 1px;
   width: 80px;
   background: linear-gradient(90deg, transparent, #b0b0b0, transparent);
+  flex-shrink: 0;
 }
 
 .title {
   margin: 0;
-  font-size: clamp(20px, 3vw, 28px);
+  font-size: clamp(18px, 3vw, 28px);
   font-weight: 700;
   letter-spacing: 0.22em;
   text-transform: uppercase;
@@ -62,11 +63,12 @@
   -webkit-text-fill-color: transparent;
   background-clip: text;
   text-shadow: none;
+  white-space: nowrap;
 }
 
 .subtitle {
   margin: 0;
-  font-size: clamp(13px, 1.5vw, 15px);
+  font-size: clamp(12px, 1.5vw, 15px);
   font-style: italic;
   letter-spacing: 0.08em;
   color: #a8a8a8;
@@ -75,6 +77,7 @@
 /* Steps Container */
 .stepsContainer {
   display: flex;
+  flex-direction: row;
   justify-content: center;
   max-width: 900px;
   margin: 0 auto;
@@ -93,7 +96,8 @@
   align-items: center;
   padding: 32px 24px 28px;
   cursor: default;
-  transition: opacity 0.7s ease, transform 0.7s ease;
+  transition: opacity 0.7s ease, transform 0.7s ease, background 0.2s ease;
+  border-right: none;
 }
 
 .stepWithBorder {
@@ -112,7 +116,7 @@
 
 .stepTitle {
   margin: 0 0 8px;
-  font-size: clamp(14px, 1.6vw, 17px);
+  font-size: clamp(13px, 1.6vw, 17px);
   font-weight: 700;
   letter-spacing: 0.04em;
   background: linear-gradient(135deg, #f0f0f0 0%, #c0c0c0 50%, #d8d8d8 100%);
@@ -124,7 +128,7 @@
 
 .stepDesc {
   margin: 0;
-  font-size: clamp(12px, 1.2vw, 14px);
+  font-size: clamp(11px, 1.2vw, 14px);
   color: #9a9a9a;
   text-align: center;
   line-height: 1.5;
@@ -134,9 +138,10 @@
 /* Trust Bar */
 .trustBar {
   display: flex;
+  flex-wrap: wrap;
   justify-content: center;
   align-items: center;
-  gap: 32px;
+  gap: 16px 32px;
   padding: 20px 24px;
   border-top: 1px solid rgba(180, 180, 180, 0.10);
   transition: opacity 0.8s ease 0.7s;
@@ -150,10 +155,11 @@
 
 .trustIcon {
   color: #c0c0c0;
+  flex-shrink: 0;
 }
 
 .trustText {
-  font-size: 12px;
+  font-size: clamp(10px, 1.2vw, 12px);
   letter-spacing: 0.14em;
   text-transform: uppercase;
   background: linear-gradient(135deg, #e0e0e0, #b0b0b0);
@@ -161,6 +167,7 @@
   -webkit-text-fill-color: transparent;
   background-clip: text;
   font-weight: 600;
+  white-space: nowrap;
 }
 
 .trustTextLight {
@@ -171,12 +178,14 @@
   width: 1px;
   height: 22px;
   background: rgba(180, 180, 180, 0.2);
+  flex-shrink: 0;
 }
 
 .trustLabel {
-  font-size: 12px;
+  font-size: clamp(10px, 1.2vw, 12px);
   color: #909090;
   letter-spacing: 0.1em;
+  white-space: nowrap;
 }
 
 /* Badge Styles */
@@ -189,6 +198,7 @@
   letter-spacing: 0.05em;
   color: #c8c8c8;
   font-family: sans-serif;
+  flex-shrink: 0;
 }
 
 .isoBadge {
@@ -222,4 +232,80 @@
 
 .step.hidden {
   transform: translateY(20px);
+}
+
+/* ── Responsive: Tablet (≤ 768px) ── */
+@media (max-width: 768px) {
+  .footer {
+    min-height: auto;
+  }
+
+  .content {
+    padding: 36px 16px 0;
+  }
+
+  .header {
+    margin-bottom: 24px;
+  }
+
+  .dividerLine {
+    width: 48px;
+  }
+
+  .stepsContainer {
+    flex-direction: column;
+    max-width: 480px;
+  }
+
+  .step {
+    padding: 24px 20px;
+    border-right: none !important;
+  }
+
+  .stepWithBorder {
+    border-right: none;
+    border-bottom: 1px solid rgba(180, 180, 180, 0.13);
+  }
+
+  .iconWrapper {
+    margin-bottom: 12px;
+  }
+
+  .trustBar {
+    gap: 12px 20px;
+    padding: 16px;
+  }
+
+  .trustDivider {
+    display: none;
+  }
+}
+
+/* ── Responsive: Mobile (≤ 480px) ── */
+@media (max-width: 480px) {
+  .content {
+    padding: 28px 12px 0;
+  }
+
+  .header {
+    margin-bottom: 20px;
+  }
+
+  .dividerLine {
+    width: 32px;
+  }
+
+  .step {
+    padding: 20px 16px;
+  }
+
+  .trustBar {
+    flex-direction: column;
+    gap: 10px;
+    padding: 14px 12px;
+  }
+
+  .trustItem {
+    justify-content: center;
+  }
 }

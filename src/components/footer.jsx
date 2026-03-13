@@ -1,8 +1,7 @@
 import { useState, useEffect } from "react";
 import { LuClipboardCheck } from "react-icons/lu";
-import { MdManageSearch } from "react-icons/md";
+import { MdManageSearch, MdOutlineVerifiedUser } from "react-icons/md";
 import { GoVerified } from "react-icons/go";
-import { MdOutlineVerifiedUser } from "react-icons/md";
 import styles from "./footer.module.css";
 
 const steps = [
@@ -36,7 +35,7 @@ export default function CertificationFooter() {
       <div className={styles.overlay} />
 
       <div className={styles.content}>
-        
+        {/* Header */}
         <div
           className={`${styles.header} ${
             visible ? styles.visible : styles.hidden
@@ -50,6 +49,7 @@ export default function CertificationFooter() {
           <p className={styles.subtitle}>— Our Certification Process —</p>
         </div>
 
+        {/* Steps */}
         <div className={styles.stepsContainer}>
           {steps.map((step, index) => (
             <div
@@ -74,6 +74,7 @@ export default function CertificationFooter() {
           ))}
         </div>
 
+        {/* Trust Bar */}
         <div
           className={`${styles.trustBar} ${
             visible ? styles.visible : styles.hidden
@@ -82,7 +83,8 @@ export default function CertificationFooter() {
           <div className={styles.trustItem}>
             <MdOutlineVerifiedUser size={22} className={styles.trustIcon} />
             <span className={styles.trustText}>
-              Secure &amp; <span className={styles.trustTextLight}>Accredited</span>
+              Secure &amp;{" "}
+              <span className={styles.trustTextLight}>Accredited</span>
             </span>
           </div>
 
