@@ -1,0 +1,136 @@
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 50px;
+    height: 70px;
+    background: linear-gradient(to bottom, #313131, #6b6b6b);
+    position: relative;
+}
+
+.logo{
+    height: 90px;
+    width: auto;
+}
+
+.navMenu ul{
+    display: flex;
+    list-style: none;
+    gap: 4vw;
+    margin: 0;
+    padding: 0;
+}
+
+.navMenu ul li a{
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    cursor: pointer;
+    padding-bottom: 5px;
+    transition: all 0.3s ease;
+}
+
+.navMenu ul li a:hover{
+    border-bottom: 2px solid silver;
+}
+
+
+button{
+    background: transparent;
+    color: white;
+    border: 1px solid #666;
+    border-radius: 5px;
+    padding: 8px 20px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: all 0.3s ease;
+}
+
+button:hover{
+    background: white;
+    color: black;
+}
+
+.hamburger{
+    display: none;
+    font-size: 28px;
+    color: white;
+    cursor: pointer;
+}
+
+.mobileLogin{
+    display: none;
+}
+
+
+@media (max-width:1024px){
+
+    .navbar{
+        padding: 10px 30px;
+    }
+
+    .navMenu ul{
+        gap: 3vw;
+    }
+
+}
+
+@media (max-width: 900px){
+
+    .navbar ul li a{
+        font-size: 14px;
+    }
+
+    button{
+        font-size: 14px;
+    }
+
+}
+
+@media (max-width:768px){
+
+    .hamburger{
+        display: block;
+    }
+
+    .desktopLogin{
+        display: none;
+    }
+
+    .mobileLogin{
+        display: block;
+    }
+
+    .navMenu{
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background: #2e2e2e;
+        display: none;
+        animation: dropdown 0.3s ease;
+    }
+
+    .showMenu{
+        display: block;
+    }
+
+    .navMenu ul{
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px 0;
+        align-items: center;
+    }
+
+}
+
+@keyframes dropdown{
+    from{
+        opacity:0;
+        transform: translateY(-10px);
+    }
+    to{
+        opacity:1;
+        transform: translateY(0);
+    }
+}

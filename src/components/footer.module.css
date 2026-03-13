@@ -1,0 +1,225 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&display=swap');
+
+.footer {
+  width: 100%;
+  min-height: 340px;
+  background-image: url('../../public/assets/images/footer_img.jpg');
+  background-size: cover;
+  background-position: center bottom;
+  background-repeat: no-repeat;
+  font-family: 'Cormorant Garamond', 'Palatino Linotype', Georgia, serif;
+  position: relative;
+  overflow: hidden;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(10, 10, 15, 0.82) 0%,
+    rgba(10, 10, 15, 0.60) 55%,
+    rgba(5, 5, 10, 0.85) 100%
+  );
+  z-index: 0;
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+  padding: 48px 24px 0;
+}
+
+/* Header Styles */
+.header {
+  text-align: center;
+  margin-bottom: 36px;
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.titleWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 8px;
+}
+
+.dividerLine {
+  height: 1px;
+  width: 80px;
+  background: linear-gradient(90deg, transparent, #b0b0b0, transparent);
+}
+
+.title {
+  margin: 0;
+  font-size: clamp(20px, 3vw, 28px);
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  background: linear-gradient(135deg, #f0f0f0 0%, #c0c0c0 40%, #909090 70%, #d8d8d8 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-shadow: none;
+}
+
+.subtitle {
+  margin: 0;
+  font-size: clamp(13px, 1.5vw, 15px);
+  font-style: italic;
+  letter-spacing: 0.08em;
+  color: #a8a8a8;
+}
+
+/* Steps Container */
+.stepsContainer {
+  display: flex;
+  justify-content: center;
+  max-width: 900px;
+  margin: 0 auto;
+  background: rgba(20, 20, 28, 0.72);
+  border: 1px solid rgba(180, 180, 180, 0.12);
+  border-radius: 6px;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 4px 32px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(200, 200, 200, 0.06);
+}
+
+/* Step Styles */
+.step {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 32px 24px 28px;
+  cursor: default;
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.stepWithBorder {
+  border-right: 1px solid rgba(180, 180, 180, 0.13);
+}
+
+.iconWrapper {
+  margin-bottom: 18px;
+  filter: drop-shadow(0 0 10px rgba(192, 192, 192, 0.35));
+}
+
+.silverIcon {
+  color: #c0c0c0;
+  filter: drop-shadow(0 0 8px rgba(192, 192, 192, 0.4));
+}
+
+.stepTitle {
+  margin: 0 0 8px;
+  font-size: clamp(14px, 1.6vw, 17px);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  background: linear-gradient(135deg, #f0f0f0 0%, #c0c0c0 50%, #d8d8d8 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-align: center;
+}
+
+.stepDesc {
+  margin: 0;
+  font-size: clamp(12px, 1.2vw, 14px);
+  color: #9a9a9a;
+  text-align: center;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+}
+
+/* Trust Bar */
+.trustBar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 32px;
+  padding: 20px 24px;
+  border-top: 1px solid rgba(180, 180, 180, 0.10);
+  transition: opacity 0.8s ease 0.7s;
+}
+
+.trustItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.trustIcon {
+  color: #c0c0c0;
+}
+
+.trustText {
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  background: linear-gradient(135deg, #e0e0e0, #b0b0b0);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-weight: 600;
+}
+
+.trustTextLight {
+  font-weight: 400;
+}
+
+.trustDivider {
+  width: 1px;
+  height: 22px;
+  background: rgba(180, 180, 180, 0.2);
+}
+
+.trustLabel {
+  font-size: 12px;
+  color: #909090;
+  letter-spacing: 0.1em;
+}
+
+/* Badge Styles */
+.ansiBadge {
+  border: 1.5px solid #b0b0b0;
+  border-radius: 3px;
+  padding: 1px 5px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  color: #c8c8c8;
+  font-family: sans-serif;
+}
+
+.isoBadge {
+  border: 1.5px solid #b0b0b0;
+  border-radius: 50%;
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  font-weight: 800;
+  color: #c8c8c8;
+  font-family: sans-serif;
+  flex-shrink: 0;
+}
+
+/* Animation States */
+.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.hidden {
+  opacity: 0;
+}
+
+.header.hidden {
+  transform: translateY(-16px);
+}
+
+.step.hidden {
+  transform: translateY(20px);
+}
